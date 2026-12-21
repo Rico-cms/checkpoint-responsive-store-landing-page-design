@@ -28,3 +28,6 @@ Chaque image montre une section différente de la page, au format de la fenêtre
 
 - `index.html` contient le contenu de la page.
 - `css/style.css` contient les couleurs et les ajustements visuels.
+- `res/` accueillera les images et autres ressources locales.
+- `js/` accueillera les scripts si le site en a besoin.
+- `screenshots/` contient les captures bureau et mobile.
