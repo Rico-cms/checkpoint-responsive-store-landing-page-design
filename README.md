@@ -19,3 +19,5 @@ Les cartes produits s’adaptent à la largeur de l’écran grâce aux classes 
 
 - `index.html` contient le contenu de la page.
 - `css/style.css` contient les couleurs et les ajustements visuels.
+- `screenshots/landing-page-desktop.png` montre la version ordinateur.
+- `screenshots/landing-page-mobile.png` montre la version mobile.
