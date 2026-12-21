@@ -15,9 +15,16 @@ Cette page présente une petite boutique d’objets pour la maison : une tasse, 
 
 Les cartes produits s’adaptent à la largeur de l’écran grâce aux classes Bootstrap. La page a été vérifiée aux largeurs 320, 390, 768 et 1440 pixels.
 
+## Captures d’écran
+
+Chaque image montre une section différente de la page, au format de la fenêtre.
+
+| Écran | Accueil | Produits | Contact |
+|---|---|---|---|
+| Bureau (1440 × 900) | `screenshots/desktop-accueil.png` | `screenshots/desktop-produits.png` | `screenshots/desktop-contact.png` |
+| Mobile (390 × 844) | `screenshots/mobile-accueil.png` | `screenshots/mobile-produits.png` | `screenshots/mobile-contact.png` |
+
 ## Fichiers
 
 - `index.html` contient le contenu de la page.
 - `css/style.css` contient les couleurs et les ajustements visuels.
-- `screenshots/landing-page-desktop.png` montre la page complète à 1440 px.
-- `screenshots/landing-page-mobile-390x844.png` montre l’écran mobile à 390 × 844 px.
